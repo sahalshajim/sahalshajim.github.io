@@ -465,8 +465,8 @@ export const patents: Patent[] = [
       "Hisham Cholakkal",
     ],
     status: "Granted",
-    number: "US12725615",
-    url: "https://patents.justia.com/patent/12725615",
+    number: "US12725615B2",
+    url: "https://patents.google.com/patent/US12725615B2/en",
   },
   {
     title:
@@ -482,8 +482,8 @@ export const patents: Patent[] = [
       "Hisham Cholakkal",
     ],
     status: "Granted",
-    number: "US12784733",
-    url: "https://patents.justia.com/patent/12784733",
+    number: "US12784733B2",
+    url: "https://patents.google.com/patent/US12784733B2/en",
   },
   {
     title: "System and method of pixel grounding large multimodal model",
@@ -589,7 +589,7 @@ export const awards: Award[] = [
   },
   { title: "Emerging Impact Award — MBZUAI CV Department", year: "2026" },
   {
-    title: "3 Granted US Patents (US12380677B2, US12725615, US12784733)",
+    title: "3 Granted US Patents (US12380677B2, US12725615B2, US12784733B2)",
     year: "2026",
   },
   { title: "Meta Llama Impact Innovation Award (BiMediX2)", year: "2024" },
